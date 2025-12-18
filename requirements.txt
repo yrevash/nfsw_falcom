@@ -1,0 +1,13 @@
+# Requirements for nsfw-classication project
+# Note: install torch separately following https://pytorch.org/ if you need CUDA builds.
+fastapi
+uvicorn[standard]
+transformers
+torch
+pillow
+requests
+opencv-python
+pydantic
+# Optional runtime helpers
+accelerate
+safetensors
